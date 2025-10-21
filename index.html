@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>[Nom du client] – Entretien et nettoyage pour l'extérieur et l'intérieur</title>
+  <meta name="description" content="Nettoyage professionnel de vos extérieurs : carrelages, terrasses et piscines. Intervention à [ville] et alentours." />
+  <link rel="icon" href="favicon.ico" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">[Nom du client]</div>
+      <nav class="nav">
+        <a href="#apropos">À propos</a>
+        <a href="#metier">Le métier</a>
+        <a href="#avantapres">Avant / Après</a>
+        <a href="#services">Services</a>
+        <a href="#contact" class="nav-cta">Demander un devis</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <img class="hero-bg" src="images/hero-clean.jpg" alt="Nettoyage professionnel - Héros" />
+    <div class="hero-overlay"></div>
+    <div class="hero-inner">
+      <h1 class="reveal">Nettoyage professionnel de vos extérieur et l'intérieur</h1>
+      <p class="reveal delay-1">Carrelages • Terrasses • Piscines — Intervention à <strong>[ville]</strong> et alentours</p>
+      <a href="#contact" class="btn reveal delay-2">Demander un devis</a>
+    </div>
+  </section>
+
+  <!-- PRESENTATION DU METIER -->
+  <section id="metier" class="section light">
+    <div class="container">
+      <h2 class="reveal">Notre métier</h2>
+      <p class="lead reveal delay-1">
+        Nous redonnons de l'éclat à vos espaces extérieurs grâce à des techniques professionnelles : nettoyage haute pression,
+        démoussage, entretien de piscine et soin des surfaces délicates (carrelage, pierre, bois).
+      </p>
+      <div class="features">
+        <div class="feature reveal"><div class="icon">🧽</div><h3>Carrelages</h3><p>Nettoyage en profondeur des sols carrelés et joints.</p></div>
+        <div class="feature reveal delay-1"><div class="icon">🏖️</div><h3>Piscines</h3><p>Nettoyage des abords, margelles et lignes d’eau.</p></div>
+        <div class="feature reveal delay-2"><div class="icon">🧼</div><h3>Terrasses</h3><p>Dégraissage, démoussage, protection hydrofuge.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AVANT / APRES -->
+  <section id="avantapres" class="section">
+    <div class="container">
+      <h2 class="reveal">Avant / Après</h2>
+      <p class="lead reveal delay-1">Faites glisser le curseur pour voir la transformation.</p>
+
+      <div class="ba-grid">
+        <!-- Compare 1 -->
+        <div class="ba-card reveal">
+          <div class="ba-wrap">
+            <img src="images/avant1.jpg" alt="Avant terrasse" class="ba before" />
+            <img src="images/apres1.jpg" alt="Après terrasse" class="ba after" />
+            <input type="range" class="ba-slider" min="0" max="100" value="50" aria-label="Comparateur avant/après">
+          </div>
+          <div class="ba-labels"><span>Avant</span><span>Après</span></div>
+        </div>
+
+        <!-- Compare 2 -->
+        <div class="ba-card reveal delay-1">
+          <div class="ba-wrap">
+            <img src="images/avant2.jpg" alt="Avant carrelage" class="ba before" />
+            <img src="images/apres2.jpg" alt="Après carrelage" class="ba after" />
+            <input type="range" class="ba-slider" min="0" max="100" value="50" aria-label="Comparateur avant/après">
+          </div>
+          <div class="ba-labels"><span>Avant</span><span>Après</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- A PROPOS -->
+  <section id="apropos" class="section light">
+    <div class="container">
+      <h2 class="reveal">À propos</h2>
+      <p class="lead reveal delay-1">
+        Basé à <strong>[ville]</strong>, <strong>[Nom du client]</strong> intervient pour l’entretien et le nettoyage
+        de vos surfaces extérieures : terrasses, piscines, carrelages et façades.
+      </p>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section">
+    <div class="container">
+      <h2 class="reveal">Nos services</h2>
+      <div class="cards">
+        <div class="card reveal"><h3>Nettoyage de carrelage</h3><p>Décapage, joints, dégraissage et protection.</p></div>
+        <div class="card reveal delay-1"><h3>Entretien de piscine</h3><p>Surfaces, margelles, lignes d’eau et abords.</p></div>
+        <div class="card reveal delay-2"><h3>Terrasses & façades</h3><p>Démoussage et nettoyage haute pression maîtrisé.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section light">
+    <div class="container">
+      <h2 class="reveal">Contact & Devis</h2>
+      <form id="contact-form" class="form reveal" action="https://formspree.io/f/[ID_Formspree]" method="POST">
+        <div class="grid">
+          <input type="text" name="nom" placeholder="Votre nom" required />
+          <input type="email" name="email" placeholder="Votre e-mail" required />
+        </div>
+        <input type="text" name="sujet" placeholder="Sujet" required />
+        <textarea name="message" rows="6" placeholder="Votre message" required></textarea>
+        <button type="submit" class="btn">Demander un devis</button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <ul class="contact-list reveal delay-1">
+        <li><strong>Téléphone :</strong> 06 00 00 00 00</li>
+        <li><strong>Email :</strong> contact@client.fr</li>
+        <li><strong>Adresse :</strong> [adresse], [ville]</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2025 [Nom du client] — Tous droits réservés</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
